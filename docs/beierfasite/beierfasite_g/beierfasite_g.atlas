@@ -1,0 +1,1208 @@
+
+beierfasite_g.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bj_piaodai_1
+  rotate: false
+  xy: 504, 2444
+  size: 500, 333
+  orig: 500, 333
+  offset: 0, 0
+  index: -1
+bj_piaodai_2
+  rotate: false
+  xy: 1463, 1387
+  size: 1059, 479
+  orig: 1059, 479
+  offset: 0, 0
+  index: -1
+bj_piaodai_3
+  rotate: false
+  xy: 2, 2474
+  size: 500, 312
+  orig: 500, 312
+  offset: 0, 0
+  index: -1
+bj_piaodai_4
+  rotate: true
+  xy: 432, 3326
+  size: 207, 300
+  orig: 207, 300
+  offset: 0, 0
+  index: -1
+bj_piaodai_5
+  rotate: false
+  xy: 1566, 2701
+  size: 446, 311
+  orig: 446, 311
+  offset: 0, 0
+  index: -1
+bj_piaodai_6
+  rotate: false
+  xy: 406, 2072
+  size: 500, 370
+  orig: 500, 370
+  offset: 0, 0
+  index: -1
+bozi_1
+  rotate: false
+  xy: 3671, 3398
+  size: 266, 181
+  orig: 266, 181
+  offset: 0, 0
+  index: -1
+bq_1_1
+  rotate: false
+  xy: 773, 3525
+  size: 252, 172
+  orig: 252, 172
+  offset: 0, 0
+  index: -1
+bq_1_1_1
+  rotate: false
+  xy: 773, 3525
+  size: 252, 172
+  orig: 252, 172
+  offset: 0, 0
+  index: -1
+bq_2_1
+  rotate: false
+  xy: 1710, 3480
+  size: 270, 172
+  orig: 270, 172
+  offset: 0, 0
+  index: -1
+bq_2_1_1
+  rotate: false
+  xy: 1710, 3480
+  size: 270, 172
+  orig: 270, 172
+  offset: 0, 0
+  index: -1
+bq_3_1
+  rotate: false
+  xy: 253, 3547
+  size: 258, 169
+  orig: 258, 169
+  offset: 0, 0
+  index: -1
+bq_3_1_1
+  rotate: false
+  xy: 253, 3547
+  size: 258, 169
+  orig: 258, 169
+  offset: 0, 0
+  index: -1
+bq_4_1
+  rotate: false
+  xy: 513, 3535
+  size: 258, 169
+  orig: 258, 169
+  offset: 0, 0
+  index: -1
+bq_4_1_1
+  rotate: false
+  xy: 513, 3535
+  size: 258, 169
+  orig: 258, 169
+  offset: 0, 0
+  index: -1
+bq_5_1
+  rotate: false
+  xy: 2733, 3432
+  size: 247, 177
+  orig: 247, 177
+  offset: 0, 0
+  index: -1
+bq_5_1_1
+  rotate: false
+  xy: 2733, 3432
+  size: 247, 177
+  orig: 247, 177
+  offset: 0, 0
+  index: -1
+bq_6_1
+  rotate: false
+  xy: 2, 3557
+  size: 249, 168
+  orig: 249, 168
+  offset: 0, 0
+  index: -1
+bq_6_1_1
+  rotate: false
+  xy: 2, 3557
+  size: 249, 168
+  orig: 249, 168
+  offset: 0, 0
+  index: -1
+bq_7_1
+  rotate: false
+  xy: 1731, 3654
+  size: 251, 153
+  orig: 251, 153
+  offset: 0, 0
+  index: -1
+bq_7_1_1
+  rotate: false
+  xy: 1731, 3654
+  size: 251, 153
+  orig: 251, 153
+  offset: 0, 0
+  index: -1
+bq_8_1
+  rotate: false
+  xy: 1471, 3679
+  size: 258, 151
+  orig: 258, 151
+  offset: 0, 0
+  index: -1
+bq_8_1_1
+  rotate: false
+  xy: 1471, 3679
+  size: 258, 151
+  orig: 258, 151
+  offset: 0, 0
+  index: -1
+bq_9_1
+  rotate: false
+  xy: 2486, 3627
+  size: 258, 158
+  orig: 258, 158
+  offset: 0, 0
+  index: -1
+bq_9_1_1
+  rotate: false
+  xy: 2486, 3627
+  size: 258, 158
+  orig: 258, 158
+  offset: 0, 0
+  index: -1
+faB_6
+  rotate: true
+  xy: 3034, 1255
+  size: 588, 596
+  orig: 588, 596
+  offset: 0, 0
+  index: -1
+faB_7
+  rotate: true
+  xy: 2, 1011
+  size: 545, 714
+  orig: 545, 714
+  offset: 0, 0
+  index: -1
+faMid_1
+  rotate: true
+  xy: 908, 1983
+  size: 393, 945
+  orig: 393, 945
+  offset: 0, 0
+  index: -1
+faMid_2
+  rotate: true
+  xy: 1006, 2378
+  size: 321, 889
+  orig: 321, 889
+  offset: 0, 0
+  index: -1
+fasi_1
+  rotate: true
+  xy: 1015, 3936
+  size: 43, 181
+  orig: 43, 181
+  offset: 0, 0
+  index: -1
+fasi_2
+  rotate: true
+  xy: 414, 3951
+  size: 28, 121
+  orig: 28, 121
+  offset: 0, 0
+  index: -1
+fasi_3
+  rotate: true
+  xy: 2099, 3912
+  size: 67, 196
+  orig: 67, 196
+  offset: 0, 0
+  index: -1
+geboL_1
+  rotate: false
+  xy: 3318, 3408
+  size: 351, 180
+  orig: 351, 180
+  offset: 0, 0
+  index: -1
+geboL_2
+  rotate: true
+  xy: 1982, 3471
+  size: 171, 499
+  orig: 171, 499
+  offset: 0, 0
+  index: -1
+geboR_1
+  rotate: false
+  xy: 2380, 3236
+  size: 341, 212
+  orig: 341, 212
+  offset: 0, 0
+  index: -1
+geboR_2
+  rotate: true
+  xy: 1047, 3680
+  size: 150, 422
+  orig: 150, 422
+  offset: 0, 0
+  index: -1
+huashi_1
+  rotate: false
+  xy: 2, 3116
+  size: 343, 227
+  orig: 343, 227
+  offset: 0, 0
+  index: -1
+jianzhaungR_guang_1
+  rotate: false
+  xy: 2730, 3904
+  size: 200, 75
+  orig: 200, 75
+  offset: 0, 0
+  index: -1
+jianzhaungR_guang_2
+  rotate: true
+  xy: 204, 3345
+  size: 200, 226
+  orig: 200, 226
+  offset: 0, 0
+  index: -1
+jianzhaungR_guang_3
+  rotate: false
+  xy: 3791, 3758
+  size: 200, 133
+  orig: 200, 133
+  offset: 0, 0
+  index: -1
+jianzhaungR_guang_4
+  rotate: false
+  xy: 3048, 3776
+  size: 200, 122
+  orig: 200, 122
+  offset: 0, 0
+  index: -1
+jianzhaungR_guang_5
+  rotate: true
+  xy: 204, 3727
+  size: 138, 200
+  orig: 138, 200
+  offset: 0, 0
+  index: -1
+jianzhuangL_10
+  rotate: false
+  xy: 1374, 3287
+  size: 255, 218
+  orig: 255, 218
+  offset: 0, 0
+  index: -1
+jianzhuangL_11
+  rotate: false
+  xy: 347, 3086
+  size: 460, 229
+  orig: 460, 229
+  offset: 0, 0
+  index: -1
+jianzhuangL_12
+  rotate: true
+  xy: 3159, 3607
+  size: 165, 216
+  orig: 165, 216
+  offset: 0, 0
+  index: -1
+jianzhuangL_13
+  rotate: false
+  xy: 2723, 3210
+  size: 432, 215
+  orig: 432, 215
+  offset: 0, 0
+  index: -1
+jianzhuangL_14
+  rotate: true
+  xy: 2746, 3616
+  size: 161, 190
+  orig: 161, 190
+  offset: 0, 0
+  index: -1
+jianzhuangL_15
+  rotate: false
+  xy: 809, 3079
+  size: 482, 236
+  orig: 482, 236
+  offset: 0, 0
+  index: -1
+jianzhuangL_16
+  rotate: false
+  xy: 3551, 3590
+  size: 300, 166
+  orig: 300, 166
+  offset: 0, 0
+  index: -1
+jianzhuangL_2
+  rotate: false
+  xy: 3536, 3897
+  size: 112, 82
+  orig: 112, 82
+  offset: 0, 0
+  index: -1
+jianzhuangL_3
+  rotate: false
+  xy: 3650, 3895
+  size: 110, 84
+  orig: 110, 84
+  offset: 0, 0
+  index: -1
+jianzhuangL_4
+  rotate: true
+  xy: 2, 391
+  size: 592, 1000
+  orig: 592, 1000
+  offset: 0, 0
+  index: -1
+jianzhuangL_5
+  rotate: false
+  xy: 2843, 2263
+  size: 611, 348
+  orig: 611, 348
+  offset: 0, 0
+  index: -1
+jianzhuangL_6
+  rotate: true
+  xy: 308, 2788
+  size: 296, 409
+  orig: 296, 409
+  offset: 0, 0
+  index: -1
+jianzhuangL_7
+  rotate: true
+  xy: 2105, 2975
+  size: 259, 356
+  orig: 259, 356
+  offset: 0, 0
+  index: -1
+jianzhuangL_8
+  rotate: true
+  xy: 2463, 2921
+  size: 287, 400
+  orig: 287, 400
+  offset: 0, 0
+  index: -1
+jianzhuangL_9
+  rotate: false
+  xy: 2, 1595
+  size: 500, 475
+  orig: 500, 475
+  offset: 0, 0
+  index: -1
+jianzhuangL_guang_1
+  rotate: false
+  xy: 2, 3728
+  size: 200, 137
+  orig: 200, 137
+  offset: 0, 0
+  index: -1
+jianzhuangL_guang_2
+  rotate: true
+  xy: 997, 3841
+  size: 92, 200
+  orig: 92, 200
+  offset: 0, 0
+  index: -1
+jianzhuangL_guang_3
+  rotate: false
+  xy: 2, 3360
+  size: 200, 195
+  orig: 200, 195
+  offset: 0, 0
+  index: -1
+jianzhuangL_piaodai_2
+  rotate: true
+  xy: 2524, 1343
+  size: 500, 508
+  orig: 500, 508
+  offset: 0, 0
+  index: -1
+jianzhuangR_10
+  rotate: true
+  xy: 564, 3706
+  size: 149, 209
+  orig: 149, 209
+  offset: 0, 0
+  index: -1
+jianzhuangR_11
+  rotate: false
+  xy: 1742, 3809
+  size: 602, 99
+  orig: 602, 99
+  offset: 0, 0
+  index: -1
+jianzhuangR_12
+  rotate: true
+  xy: 3443, 3770
+  size: 125, 193
+  orig: 125, 193
+  offset: 0, 0
+  index: -1
+jianzhuangR_13
+  rotate: false
+  xy: 2, 3867
+  size: 460, 82
+  orig: 460, 82
+  offset: 0, 0
+  index: -1
+jianzhuangR_14
+  rotate: true
+  xy: 3250, 3774
+  size: 124, 191
+  orig: 124, 191
+  offset: 0, 0
+  index: -1
+jianzhuangR_15
+  rotate: false
+  xy: 1199, 3832
+  size: 541, 92
+  orig: 541, 92
+  offset: 0, 0
+  index: -1
+jianzhuangR_16
+  rotate: false
+  xy: 1855, 1868
+  size: 1082, 393
+  orig: 1082, 393
+  offset: 0, 0
+  index: -1
+jianzhuangR_2
+  rotate: false
+  xy: 3851, 3893
+  size: 167, 86
+  orig: 167, 86
+  offset: 0, 0
+  index: -1
+jianzhuangR_3
+  rotate: false
+  xy: 2297, 3910
+  size: 146, 69
+  orig: 146, 69
+  offset: 0, 0
+  index: -1
+jianzhuangR_5
+  rotate: false
+  xy: 2597, 3787
+  size: 200, 115
+  orig: 200, 115
+  offset: 0, 0
+  index: -1
+jianzhuangR_6
+  rotate: true
+  xy: 3456, 2255
+  size: 356, 407
+  orig: 356, 407
+  offset: 0, 0
+  index: -1
+jianzhuangR_7
+  rotate: true
+  xy: 2014, 2653
+  size: 320, 358
+  orig: 320, 358
+  offset: 0, 0
+  index: -1
+jianzhuangR_8
+  rotate: true
+  xy: 2, 2114
+  size: 358, 402
+  orig: 358, 402
+  offset: 0, 0
+  index: -1
+jianzhuangR_9
+  rotate: true
+  xy: 3646, 1753
+  size: 500, 418
+  orig: 500, 418
+  offset: 0, 0
+  index: -1
+jianzhuangR_piaodai_2
+  rotate: true
+  xy: 3121, 611
+  size: 642, 811
+  orig: 642, 811
+  offset: 0, 0
+  index: -1
+lian_1
+  rotate: true
+  xy: 1365, 3934
+  size: 45, 87
+  orig: 45, 87
+  offset: 0, 0
+  index: -1
+lian_2
+  rotate: true
+  xy: 1897, 2305
+  size: 346, 367
+  orig: 346, 367
+  offset: 0, 0
+  index: -1
+lian_3
+  rotate: true
+  xy: 1882, 3922
+  size: 57, 70
+  orig: 57, 70
+  offset: 0, 0
+  index: -1
+lianhong_1
+  rotate: false
+  xy: 775, 3699
+  size: 270, 140
+  orig: 270, 140
+  offset: 0, 0
+  index: -1
+liuhai_1
+  rotate: true
+  xy: 1307, 3507
+  size: 170, 401
+  orig: 170, 401
+  offset: 0, 0
+  index: -1
+liuhai_2
+  rotate: true
+  xy: 2799, 3779
+  size: 119, 247
+  orig: 119, 247
+  offset: 0, 0
+  index: -1
+liuhai_3
+  rotate: true
+  xy: 2346, 3801
+  size: 106, 249
+  orig: 106, 249
+  offset: 0, 0
+  index: -1
+liuhai_4
+  rotate: true
+  xy: 2019, 3259
+  size: 210, 359
+  orig: 210, 359
+  offset: 0, 0
+  index: -1
+meimao_1
+  rotate: false
+  xy: 2, 3959
+  size: 88, 20
+  orig: 88, 20
+  offset: 0, 0
+  index: -1
+meimao_1_1
+  rotate: false
+  xy: 2, 3959
+  size: 88, 20
+  orig: 88, 20
+  offset: 0, 0
+  index: -1
+meimao_2
+  rotate: false
+  xy: 802, 3948
+  size: 75, 31
+  orig: 75, 31
+  offset: 0, 0
+  index: -1
+meimao_2_1
+  rotate: false
+  xy: 802, 3948
+  size: 75, 31
+  orig: 75, 31
+  offset: 0, 0
+  index: -1
+qunziF_1
+  rotate: false
+  xy: 2006, 2
+  size: 1476, 607
+  orig: 1476, 607
+  offset: 0, 0
+  index: -1
+qunziF_1_1
+  rotate: false
+  xy: 2006, 2
+  size: 1476, 607
+  orig: 1476, 607
+  offset: 0, 0
+  index: -1
+qunziF_11
+  rotate: true
+  xy: 2939, 1845
+  size: 408, 705
+  orig: 408, 705
+  offset: 0, 0
+  index: -1
+qunziF_15
+  rotate: true
+  xy: 3377, 3601
+  size: 167, 172
+  orig: 167, 172
+  offset: 0, 0
+  index: -1
+qunziF_16
+  rotate: false
+  xy: 634, 3859
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+qunziF_3
+  rotate: false
+  xy: 718, 985
+  size: 635, 571
+  orig: 635, 571
+  offset: 0, 0
+  index: -1
+qunziF_4
+  rotate: true
+  xy: 3157, 3198
+  size: 198, 713
+  orig: 198, 713
+  offset: 0, 0
+  index: -1
+qunziF_5
+  rotate: true
+  xy: 734, 3317
+  size: 188, 638
+  orig: 188, 638
+  offset: 0, 0
+  index: -1
+qunziF_6
+  rotate: true
+  xy: 1293, 3014
+  size: 243, 810
+  orig: 243, 810
+  offset: 0, 0
+  index: -1
+qunziF_7
+  rotate: true
+  xy: 719, 2779
+  size: 298, 538
+  orig: 298, 538
+  offset: 0, 0
+  index: -1
+qunziF_8
+  rotate: true
+  xy: 2266, 2267
+  size: 344, 575
+  orig: 344, 575
+  offset: 0, 0
+  index: -1
+qunziF_9
+  rotate: true
+  xy: 2291, 687
+  size: 566, 828
+  orig: 566, 828
+  offset: 0, 0
+  index: -1
+shengziF_1
+  rotate: true
+  xy: 1004, 209
+  size: 629, 1000
+  orig: 629, 1000
+  offset: 0, 0
+  index: -1
+shengziMid_1
+  rotate: false
+  xy: 2483, 3450
+  size: 248, 175
+  orig: 248, 175
+  offset: 0, 0
+  index: -1
+shengziMid_2
+  rotate: false
+  xy: 3853, 3581
+  size: 187, 175
+  orig: 187, 175
+  offset: 0, 0
+  index: -1
+shouL_1
+  rotate: false
+  xy: 406, 3718
+  size: 156, 141
+  orig: 156, 141
+  offset: 0, 0
+  index: -1
+shouL_2
+  rotate: true
+  xy: 829, 3845
+  size: 90, 166
+  orig: 90, 166
+  offset: 0, 0
+  index: -1
+shouL_3
+  rotate: true
+  xy: 1614, 3926
+  size: 53, 144
+  orig: 53, 144
+  offset: 0, 0
+  index: -1
+shouL_4
+  rotate: true
+  xy: 1760, 3925
+  size: 54, 120
+  orig: 54, 120
+  offset: 0, 0
+  index: -1
+shouL_5
+  rotate: true
+  xy: 2938, 3611
+  size: 163, 219
+  orig: 163, 219
+  offset: 0, 0
+  index: -1
+shouR_1
+  rotate: true
+  xy: 3638, 3761
+  size: 131, 151
+  orig: 131, 151
+  offset: 0, 0
+  index: -1
+shouR_2
+  rotate: true
+  xy: 464, 3861
+  size: 86, 168
+  orig: 86, 168
+  offset: 0, 0
+  index: -1
+shouR_3
+  rotate: true
+  xy: 2445, 3909
+  size: 70, 158
+  orig: 70, 158
+  offset: 0, 0
+  index: -1
+shouR_4
+  rotate: true
+  xy: 1954, 3916
+  size: 63, 143
+  orig: 63, 143
+  offset: 0, 0
+  index: -1
+shouR_5
+  rotate: true
+  xy: 1984, 3654
+  size: 153, 211
+  orig: 153, 211
+  offset: 0, 0
+  index: -1
+tuiL_1
+  rotate: false
+  xy: 736, 3857
+  size: 91, 89
+  orig: 91, 89
+  offset: 0, 0
+  index: -1
+tuiL_2
+  rotate: true
+  xy: 2982, 3427
+  size: 178, 334
+  orig: 178, 334
+  offset: 0, 0
+  index: -1
+tuiL_3
+  rotate: true
+  xy: 2865, 2917
+  size: 279, 1226
+  orig: 279, 1226
+  offset: 0, 0
+  index: -1
+tuiL_4
+  rotate: true
+  xy: 1355, 840
+  size: 545, 934
+  orig: 545, 934
+  offset: 0, 0
+  index: -1
+tuiR_1
+  rotate: false
+  xy: 3762, 3894
+  size: 87, 85
+  orig: 87, 85
+  offset: 0, 0
+  index: -1
+tuiR_2
+  rotate: true
+  xy: 2605, 3909
+  size: 70, 123
+  orig: 70, 123
+  offset: 0, 0
+  index: -1
+tuiR_3
+  rotate: true
+  xy: 1631, 3272
+  size: 197, 386
+  orig: 197, 386
+  offset: 0, 0
+  index: -1
+tuiR_4
+  rotate: true
+  xy: 2374, 2613
+  size: 302, 1392
+  orig: 302, 1392
+  offset: 0, 0
+  index: -1
+tuiR_5
+  rotate: true
+  xy: 504, 1558
+  size: 423, 957
+  orig: 423, 957
+  offset: 0, 0
+  index: -1
+xianglian_1
+  rotate: true
+  xy: 2932, 3900
+  size: 79, 602
+  orig: 79, 602
+  offset: 0, 0
+  index: -1
+xiongB_1
+  rotate: true
+  xy: 1198, 3935
+  size: 44, 50
+  orig: 44, 50
+  offset: 0, 0
+  index: -1
+xiongB_2
+  rotate: true
+  xy: 879, 3946
+  size: 33, 42
+  orig: 33, 42
+  offset: 0, 0
+  index: -1
+xiongL_1
+  rotate: false
+  xy: 1027, 3509
+  size: 278, 169
+  orig: 278, 169
+  offset: 0, 0
+  index: -1
+xiongL_2
+  rotate: false
+  xy: 1259, 2712
+  size: 305, 300
+  orig: 305, 300
+  offset: 0, 0
+  index: -1
+xiongR_1
+  rotate: false
+  xy: 2197, 3644
+  size: 287, 155
+  orig: 287, 155
+  offset: 0, 0
+  index: -1
+xiongR_2
+  rotate: true
+  xy: 2, 2819
+  size: 295, 304
+  orig: 295, 304
+  offset: 0, 0
+  index: -1
+yanL_1
+  rotate: false
+  xy: 1250, 3935
+  size: 113, 44
+  orig: 113, 44
+  offset: 0, 0
+  index: -1
+yanL_1_1
+  rotate: false
+  xy: 1250, 3935
+  size: 113, 44
+  orig: 113, 44
+  offset: 0, 0
+  index: -1
+yanL_2
+  rotate: false
+  xy: 537, 3950
+  size: 45, 29
+  orig: 45, 29
+  offset: 0, 0
+  index: -1
+yanL_3
+  rotate: false
+  xy: 584, 3949
+  size: 69, 30
+  orig: 69, 30
+  offset: 0, 0
+  index: -1
+yanL_4
+  rotate: false
+  xy: 655, 3949
+  size: 79, 30
+  orig: 79, 30
+  offset: 0, 0
+  index: -1
+yanL_4_1
+  rotate: false
+  xy: 655, 3949
+  size: 79, 30
+  orig: 79, 30
+  offset: 0, 0
+  index: -1
+yanR_1
+  rotate: false
+  xy: 1454, 3932
+  size: 102, 47
+  orig: 102, 47
+  offset: 0, 0
+  index: -1
+yanR_1_1
+  rotate: false
+  xy: 1454, 3932
+  size: 102, 47
+  orig: 102, 47
+  offset: 0, 0
+  index: -1
+yanR_2
+  rotate: false
+  xy: 923, 3943
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+yanR_3
+  rotate: false
+  xy: 736, 3949
+  size: 64, 30
+  orig: 64, 30
+  offset: 0, 0
+  index: -1
+yanR_4
+  rotate: false
+  xy: 171, 3955
+  size: 80, 24
+  orig: 80, 24
+  offset: 0, 0
+  index: -1
+yanR_4_1
+  rotate: false
+  xy: 171, 3955
+  size: 80, 24
+  orig: 80, 24
+  offset: 0, 0
+  index: -1
+zui_1
+  rotate: false
+  xy: 253, 3955
+  size: 51, 24
+  orig: 51, 24
+  offset: 0, 0
+  index: -1
+zui_2
+  rotate: false
+  xy: 306, 3952
+  size: 52, 27
+  orig: 52, 27
+  offset: 0, 0
+  index: -1
+zui_3
+  rotate: false
+  xy: 360, 3952
+  size: 52, 27
+  orig: 52, 27
+  offset: 0, 0
+  index: -1
+zui_4
+  rotate: true
+  xy: 1558, 3928
+  size: 51, 54
+  orig: 51, 54
+  offset: 0, 0
+  index: -1
+zui_5
+  rotate: false
+  xy: 126, 3956
+  size: 43, 23
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+zui_6
+  rotate: false
+  xy: 967, 3937
+  size: 46, 42
+  orig: 46, 42
+  offset: 0, 0
+  index: -1
+zui_7
+  rotate: false
+  xy: 92, 3957
+  size: 32, 22
+  orig: 32, 22
+  offset: 0, 0
+  index: -1
+
+beierfasite_g2.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+faB_5
+  rotate: true
+  xy: 1004, 2644
+  size: 742, 870
+  orig: 742, 870
+  offset: 0, 0
+  index: -1
+jianzhuangL_1
+  rotate: true
+  xy: 2, 1866
+  size: 822, 1000
+  orig: 822, 1000
+  offset: 0, 0
+  index: -1
+jianzhuangL_piaodai_1
+  rotate: true
+  xy: 2231, 886
+  size: 864, 1000
+  orig: 864, 1000
+  offset: 0, 0
+  index: -1
+jianzhuangR_1
+  rotate: true
+  xy: 2730, 1752
+  size: 829, 1000
+  orig: 829, 1000
+  offset: 0, 0
+  index: -1
+jianzhuangR_4
+  rotate: true
+  xy: 2, 2690
+  size: 696, 1000
+  orig: 696, 1000
+  offset: 0, 0
+  index: -1
+jianzhuangR_piaodai_1
+  rotate: false
+  xy: 1149, 85
+  size: 1000, 921
+  orig: 1000, 921
+  offset: 0, 0
+  index: -1
+qunziB_1
+  rotate: false
+  xy: 2151, 2
+  size: 1500, 882
+  orig: 1500, 882
+  offset: 0, 0
+  index: -1
+qunziF_10
+  rotate: true
+  xy: 2, 140
+  size: 866, 1145
+  orig: 866, 1145
+  offset: 0, 0
+  index: -1
+qunziF_12
+  rotate: true
+  xy: 864, 1008
+  size: 830, 1365
+  orig: 830, 1365
+  offset: 0, 0
+  index: -1
+qunziF_14
+  rotate: false
+  xy: 2, 1016
+  size: 860, 848
+  orig: 860, 848
+  offset: 0, 0
+  index: -1
+qunziF_2
+  rotate: false
+  xy: 1004, 1840
+  size: 1724, 782
+  orig: 1724, 782
+  offset: 0, 0
+  index: -1
+renyy_1
+  rotate: false
+  xy: 2878, 2583
+  size: 1000, 803
+  orig: 1000, 803
+  offset: 0, 0
+  index: -1
+shengziF_2
+  rotate: true
+  xy: 1876, 2624
+  size: 762, 1000
+  orig: 762, 1000
+  offset: 0, 0
+  index: -1
+
+beierfasite_g3.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bj_1
+  rotate: false
+  xy: 2, 2370
+  size: 1920, 1238
+  orig: 1920, 1238
+  offset: 0, 0
+  index: -1
+faB_1
+  rotate: false
+  xy: 1924, 2212
+  size: 1633, 1396
+  orig: 1633, 1396
+  offset: 0, 0
+  index: -1
+faB_1_1
+  rotate: false
+  xy: 1924, 2212
+  size: 1633, 1396
+  orig: 1633, 1396
+  offset: 0, 0
+  index: -1
+faB_2
+  rotate: false
+  xy: 2, 5
+  size: 1344, 1218
+  orig: 1344, 1218
+  offset: 0, 0
+  index: -1
+faB_3
+  rotate: false
+  xy: 1924, 1035
+  size: 1351, 1175
+  orig: 1351, 1175
+  offset: 0, 0
+  index: -1
+faB_3_1
+  rotate: false
+  xy: 1924, 1035
+  size: 1351, 1175
+  orig: 1351, 1175
+  offset: 0, 0
+  index: -1
+faB_4
+  rotate: false
+  xy: 2, 1225
+  size: 1920, 1143
+  orig: 1920, 1143
+  offset: 0, 0
+  index: -1
+qunziF_13
+  rotate: true
+  xy: 1348, 2
+  size: 1031, 1280
+  orig: 1031, 1280
+  offset: 0, 0
+  index: -1
+shenti_1
+  rotate: true
+  xy: 2630, 19
+  size: 1014, 959
+  orig: 1014, 959
+  offset: 0, 0
+  index: -1
