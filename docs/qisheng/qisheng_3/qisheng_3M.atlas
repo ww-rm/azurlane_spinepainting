@@ -1,0 +1,55 @@
+
+qisheng_3M.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cb_h
+  rotate: true
+  xy: 2984, 699
+  size: 1796, 626
+  orig: 1796, 628
+  offset: 0, 0
+  index: -1
+cb_h_hj111
+  rotate: true
+  xy: 3441, 989
+  size: 886, 653
+  orig: 2394, 837
+  offset: 158, 181
+  index: -1
+tf200
+  rotate: false
+  xy: 3527, 1965
+  size: 404, 532
+  orig: 1411, 1142
+  offset: 0, 145
+  index: -1
+w1
+  rotate: true
+  xy: 1826, 162
+  size: 2333, 812
+  orig: 2333, 815
+  offset: 0, 0
+  index: -1
+w1_b
+  rotate: 270
+  xy: 2286, 162
+  size: 2333, 812
+  orig: 2333, 815
+  offset: 0, 0
+  index: -1
+w2_h
+  rotate: false
+  xy: 2, 168
+  size: 1822, 2327
+  orig: 1822, 2327
+  offset: 0, 0
+  index: -1
+wgy_tf20
+  rotate: true
+  xy: 2636, 4
+  size: 1148, 1129
+  orig: 1411, 1142
+  offset: 236, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+tianjinfeng_2B2.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+111111_00003
+  rotate: false
+  xy: 2414, 2642
+  size: 1205, 1272
+  orig: 1205, 1272
+  offset: 0, 0
+  index: -1
+b_zz_qB
+  rotate: false
+  xy: 2414, 1557
+  size: 680, 566
+  orig: 680, 566
+  offset: 0, 0
+  index: -1
+bj_a
+  rotate: false
+  xy: 2, 1371
+  size: 2410, 2543
+  orig: 2410, 2543
+  offset: 0, 0
+  index: -1
+bj_a_yizi
+  rotate: false
+  xy: 2741, 46
+  size: 353, 285
+  orig: 2409, 2543
+  offset: 1039, 1470
+  index: -1
+bj_b
+  rotate: false
+  xy: 2, 2
+  size: 2410, 1367
+  orig: 2410, 1367
+  offset: 0, 0
+  index: -1
+bj_huli
+  rotate: false
+  xy: 2414, 177
+  size: 454, 506
+  orig: 783, 827
+  offset: 308, 62
+  index: -1
+ggg
+  rotate: false
+  xy: 2414, 1121
+  size: 434, 434
+  orig: 434, 450
+  offset: 0, 16
+  index: -1
+ggg2
+  rotate: false
+  xy: 2414, 685
+  size: 434, 434
+  orig: 434, 450
+  offset: 0, 16
+  index: -1
+yzzzzz
+  rotate: false
+  xy: 2414, 2125
+  size: 976, 515
+  orig: 976, 526
+  offset: 0, 0
+  index: -1
+zz_qA2
+  rotate: true
+  xy: 2869, 330
+  size: 1116, 81
+  orig: 1116, 81
+  offset: 0, 0
+  index: -1

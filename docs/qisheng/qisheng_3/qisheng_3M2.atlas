@@ -1,0 +1,20 @@
+
+qisheng_3M2.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+w2
+  rotate: false
+  xy: 2, 2
+  size: 1822, 2327
+  orig: 1822, 2327
+  offset: 0, 0
+  index: -1
+w2_b
+  rotate: false
+  xy: 1826, 2
+  size: 1822, 2327
+  orig: 1822, 2327
+  offset: 0, 0
+  index: -1

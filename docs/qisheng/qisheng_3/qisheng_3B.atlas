@@ -1,0 +1,90 @@
+
+qisheng_3B.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bj
+  rotate: false
+  xy: 1912, 2142
+  size: 1907, 1637
+  orig: 1907, 1637
+  offset: 0, 0
+  index: -1
+bj_gai
+  rotate: false
+  xy: 2, 2142
+  size: 1908, 1637
+  orig: 1908, 1637
+  offset: 0, 0
+  index: -1
+fazhen_gb
+  rotate: false
+  xy: 2047, 1322
+  size: 953, 818
+  orig: 953, 818
+  offset: 0, 0
+  index: -1
+fz_gg2_b
+  rotate: true
+  xy: 3002, 1186
+  size: 954, 797
+  orig: 954, 797
+  offset: 0, 0
+  index: -1
+lizi11234
+  rotate: true
+  xy: 2, 737
+  size: 483, 576
+  orig: 483, 576
+  offset: 0, 0
+  index: -1
+lizi11234_b
+  rotate: false
+  xy: 3384, 608
+  size: 483, 576
+  orig: 483, 576
+  offset: 0, 0
+  index: -1
+tf21
+  rotate: true
+  xy: 1847, 4
+  size: 862, 990
+  orig: 878, 990
+  offset: 16, 0
+  index: -1
+tf22
+  rotate: 180
+  xy: 766, 645
+  size: 1595, 868
+  orig: 1862, 869
+  offset: 0, 1
+  index: -1
+wgy_tf17
+  rotate: false
+  xy: 2362, 658
+  size: 1020, 663
+  orig: 1046, 715
+  offset: 26, 1
+  index: -1
+wgy_tf23
+  rotate: 180
+  xy: 2, 1222
+  size: 2044, 919
+  orig: 2044, 926
+  offset: 0, 7
+  index: -1
+wgy_tf24
+  rotate: false
+  xy: 722, 1622
+  size: 349, 287
+  orig: 351, 289
+  offset: 1, 1
+  index: -1
+wgy_tf25
+  rotate: false
+  xy: 2, 293
+  size: 765, 443
+  orig: 765, 446
+  offset: 0, 3
+  index: -1

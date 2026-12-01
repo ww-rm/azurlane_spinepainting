@@ -1,0 +1,83 @@
+
+tianjinfeng_2B.png
+size: 4096,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3_wu
+  rotate: false
+  xy: 3620, 246
+  size: 474, 460
+  orig: 500, 500
+  offset: 26, 16
+  index: -1
+a_wbb1
+  rotate: false
+  xy: 1100, 494
+  size: 1747, 1429
+  orig: 1764, 1448
+  offset: 0, 0
+  index: -1
+a_wbb2
+  rotate: true
+  xy: 2072, 182
+  size: 1741, 1635
+  orig: 1741, 1635
+  offset: 0, 0
+  index: -1
+bowen
+  rotate: false
+  xy: 717, 75
+  size: 469, 421
+  orig: 469, 421
+  offset: 0, 0
+  index: -1
+cyyyy
+  rotate: true
+  xy: 3562, 1349
+  size: 573, 469
+  orig: 573, 469
+  offset: 0, 0
+  index: -1
+kkk_bi
+  rotate: false
+  xy: 1141, 1847
+  size: 75, 75
+  orig: 77, 77
+  offset: 1, 1
+  index: -1
+kkk_shou
+  rotate: false
+  xy: 1433, 104
+  size: 637, 713
+  orig: 637, 713
+  offset: 0, 0
+  index: -1
+kkk_shou_yl
+  rotate: true
+  xy: 2, 100
+  size: 637, 713
+  orig: 637, 713
+  offset: 0, 0
+  index: -1
+kkk_zhi
+  rotate: false
+  xy: 2, 739
+  size: 1137, 1183
+  orig: 1139, 1185
+  offset: 1, 1
+  index: -1
+wenzi
+  rotate: false
+  xy: 2301, 1571
+  size: 295, 351
+  orig: 295, 351
+  offset: 0, 0
+  index: -1
+youling_shou
+  rotate: true
+  xy: 3284, 3
+  size: 503, 604
+  orig: 552, 677
+  offset: 15, 70
+  index: -1
